@@ -9,7 +9,9 @@ What it does:
   1. Verifies every code-based answer key by running the code.
   2. Checks that no sentence in the explanations exceeds 22 words.
   3. Writes js/exams-data.js (used by index.html).
-  4. Writes docs/answer-key-exam-a.md and docs/answer-key-exam-b.md.
+  4. Writes docs/answer-key-exam-a.md through docs/answer-key-exam-d.md.
+
+Exams C and D live in scripts/more_exams.py.
 """
 import json
 import pathlib
@@ -507,6 +509,10 @@ def verify(exam_id, idx, q):
         assert q["expect"](raw) == correct, f"{label}: computed {q['expect'](raw)!r}, key {correct!r}"
 
 
+# A different salt for Exam D gives a more even spread of answer letters.
+SHUFFLE_SALT = {"D": "-e"}
+
+
 def shuffle_options(exam_id, n, q):
     """Shuffle options with a fixed seed so builds are repeatable.
 
@@ -516,7 +522,7 @@ def shuffle_options(exam_id, n, q):
     if all(opt in NUM_WORD.values() or opt == "sixteen" for opt in q["options"]):
         return q
     import random
-    rng = random.Random(f"pcep-{exam_id}-{n}")
+    rng = random.Random(f"pcep-{exam_id}-{n}{SHUFFLE_SALT.get(exam_id, '')}")
     order = list(range(len(q["options"])))
     rng.shuffle(order)
     q["options"] = [q["options"][i] for i in order]
@@ -532,8 +538,10 @@ def sentence_check(label, text):
 
 
 def build():
+    from more_exams import EXAM_C, EXAM_D
+    all_exams = EXAMS + [("C", "Exam C", EXAM_C), ("D", "Exam D", EXAM_D)]
     exams_out = []
-    for exam_id, title, questions in EXAMS:
+    for exam_id, title, questions in all_exams:
         counts = {}
         for i, q in enumerate(questions, 1):
             verify(exam_id, i, q)

@@ -206,6 +206,8 @@
   }
 
   /* --------------------------------------------------------------- home */
+  const NUM_TEXT = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight'];
+
   function renderHome() {
     document.title = 'PCEP Practice Exams';
     const saved = loadSession();
@@ -213,7 +215,7 @@
     setMain(
       h('h1', null, 'PCEP practice exams'),
       h('p', { class: 'lede' },
-        'Two original practice exams for the Python Institute PCEP certification. ' +
+        NUM_TEXT[DATA.exams.length] + ' original practice exams for the Python Institute PCEP certification. ' +
         'Each has ' + DATA.exams[0].questions.length + ' questions, an answer key, and a full solution for every question.'),
       saved ? resumePanel(saved) : null,
       settingsPanel(),
