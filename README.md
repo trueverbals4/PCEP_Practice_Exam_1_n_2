@@ -25,6 +25,12 @@ Hoodtronics LLC — Indianapolis, IN
 
 - In the app, open an exam card and choose "Answer key".
 - As files, see `docs/answer-key-exam-a.md` and `docs/answer-key-exam-b.md`.
+- Each answer key links to Edube for more practice: https://edube.org/
+
+## Study more
+
+- Edube hosts Python Institute courses and practice tests: https://edube.org/
+- Use these exams as extra practice alongside the Python Institute material.
 
 ## Folder layout
 

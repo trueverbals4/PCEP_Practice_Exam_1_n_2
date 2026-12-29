@@ -4,6 +4,8 @@ Hoodtronics LLC — Indianapolis, IN
 
 Pass mark: 70 percent. Multi-select questions are scored all-or-nothing.
 
+Study more with the Python Institute's courses and practice tests on Edube: https://edube.org/
+
 ## Quick key
 
 | Q | Answer |
