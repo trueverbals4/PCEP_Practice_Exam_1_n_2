@@ -75,3 +75,5 @@ Released under the MIT License. See `LICENSE`.
 This is unofficial practice material written by Hoodtronics LLC.
 It is not affiliated with or endorsed by the Python Institute.
 Real exam content and scoring rules may differ.
+
+For more on the official exam and preparation, visit the Python Institute at https://pythoninstitute.org/
