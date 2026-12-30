@@ -7,6 +7,10 @@ Hoodtronics LLC — Indianapolis, IN
 
 ## Open the app
 
+**Online:** https://trueverbals4.github.io/PCEP_Practice_Exam_1_n_2/
+
+**Offline:**
+
 1. Download or clone this folder.
 2. Double-click `index.html`. It runs in any modern browser.
 3. No install, server, or internet connection is needed.
