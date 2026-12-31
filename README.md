@@ -1,6 +1,6 @@
 # PCEP Practice Exams
 
-Six original practice exams for the Python Institute PCEP certification.
+Eight original practice exams for the Python Institute PCEP certification.
 Each exam has 35 questions, answer keys, and written solutions.
 
 Hoodtronics LLC — Indianapolis, IN
@@ -17,7 +17,7 @@ Hoodtronics LLC — Indianapolis, IN
 
 ## What you get
 
-- Six exams of 35 questions each, split across the four PCEP blocks.
+- Eight exams of 35 questions each, split across the four PCEP blocks.
 - Exam mode with an optional 45-minute timer. The pass mark is 70%.
 - Practice mode that checks each answer and shows the solution at once.
 - A flag tool, a question map, and a review of every missed question.
@@ -28,7 +28,7 @@ Hoodtronics LLC — Indianapolis, IN
 ## Answer keys
 
 - In the app, open an exam card and choose "Answer key".
-- As files, see `docs/answer-key-exam-a.md` through `docs/answer-key-exam-f.md`.
+- As files, see `docs/answer-key-exam-a.md` through `docs/answer-key-exam-h.md`.
 - Each answer key links to Edube for more practice: https://edube.org/
 
 ## Study more
@@ -45,6 +45,7 @@ Hoodtronics LLC — Indianapolis, IN
 - `scripts/build_exams.py` holds Exams A and B and the build script.
 - `scripts/more_exams.py` holds the questions for Exams C and D.
 - `scripts/exams_e_f.py` holds the questions for Exams E and F.
+- `scripts/exams_g_h.py` holds the questions for Exams G and H.
 - `docs/` holds the generated answer keys.
 
 ## Rebuild after editing questions

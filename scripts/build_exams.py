@@ -9,10 +9,11 @@ What it does:
   1. Verifies every code-based answer key by running the code.
   2. Checks that no sentence in the explanations exceeds 22 words.
   3. Writes js/exams-data.js (used by index.html).
-  4. Writes docs/answer-key-exam-a.md through docs/answer-key-exam-f.md.
+  4. Writes docs/answer-key-exam-a.md through docs/answer-key-exam-h.md.
 
 Exams C and D live in scripts/more_exams.py.
 Exams E and F live in scripts/exams_e_f.py.
+Exams G and H live in scripts/exams_g_h.py.
 """
 import json
 import pathlib
@@ -510,8 +511,8 @@ def verify(exam_id, idx, q):
         assert q["expect"](raw) == correct, f"{label}: computed {q['expect'](raw)!r}, key {correct!r}"
 
 
-# A different salt for Exams D and E gives a more even spread of answer letters.
-SHUFFLE_SALT = {"D": "-e", "E": "-c"}
+# A different salt for Exams D, E and H gives a more even spread of answer letters.
+SHUFFLE_SALT = {"D": "-e", "E": "-c", "H": "-c"}
 
 
 def shuffle_options(exam_id, n, q):
@@ -541,8 +542,10 @@ def sentence_check(label, text):
 def build():
     from more_exams import EXAM_C, EXAM_D
     from exams_e_f import EXAM_E, EXAM_F
+    from exams_g_h import EXAM_G, EXAM_H
     all_exams = EXAMS + [("C", "Exam C", EXAM_C), ("D", "Exam D", EXAM_D),
-                         ("E", "Exam E", EXAM_E), ("F", "Exam F", EXAM_F)]
+                         ("E", "Exam E", EXAM_E), ("F", "Exam F", EXAM_F),
+                         ("G", "Exam G", EXAM_G), ("H", "Exam H", EXAM_H)]
     exams_out = []
     for exam_id, title, questions in all_exams:
         counts = {}
