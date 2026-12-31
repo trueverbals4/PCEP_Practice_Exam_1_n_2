@@ -2588,6 +2588,1298 @@ window.PCEP_DATA = {
      "why": "`global n` lets the function change the outer variable. Each call triples it: 1 becomes 3, then 9."
     }
    ]
+  },
+  {
+   "id": "E",
+   "title": "Exam E",
+   "blockCounts": {
+    "1": 6,
+    "2": 10,
+    "3": 9,
+    "4": 10
+   },
+   "questions": [
+    {
+     "n": 1,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "print(\"1\", \"2\", sep=\"+\", end=\"=\")\nprint(1 + 2)",
+     "options": [
+      "12=3",
+      "1+2=3",
+      "1+2 3",
+      "1 + 2 = 3"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "The first print joins 1 and 2 with a plus sign. Its `end` adds an equals sign, so no newline follows. The second print adds 3 on the same line."
+    },
+    {
+     "n": 2,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output if the user enters two lines containing `6` and `2` respectively?",
+     "code": "a = input()\nb = input()\nprint(int(a) // int(b), a * 2)",
+     "options": [
+      "3 62",
+      "3.0 66",
+      "3 66",
+      "3 12"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`int()` turns the text into numbers, so 6 // 2 is 3. Repeating the text \"6\" twice gives 66."
+    },
+    {
+     "n": 3,
+     "block": 1,
+     "type": "multi",
+     "text": "Which of the following variable names are legal? (Select two answers)",
+     "code": null,
+     "options": [
+      "class",
+      "_total",
+      "2price",
+      "price2"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1,
+      3
+     ],
+     "why": "`class` is a reserved word. A name cannot start with a digit. `_total` and `price2` follow the naming rules."
+    },
+    {
+     "n": 4,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "print(2 + 3 * 4, (2 + 3) * 4, 2 ** 2 ** 3)",
+     "options": [
+      "14 20 256",
+      "14 25 256",
+      "20 20 64",
+      "14 20 64"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "Multiplication comes before addition, so 2 + 3 * 4 is 14. Brackets make (2 + 3) * 4 equal to 20. The `**` operator groups from the right, so 2 ** 2 ** 3 is 2 ** 8, which is 256."
+    },
+    {
+     "n": 5,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "x = 7\nx -= 2\nx *= 3\nx //= 4\nprint(x)",
+     "options": [
+      "5",
+      "4",
+      "3.75",
+      "3"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "x goes 7, then 5, then 15. The last step, `//=`, gives 15 // 4, which is 3. Floor division of integers stays an integer."
+    },
+    {
+     "n": 6,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "print(bool(0), bool(\"\"), bool(\"False\"), bool(-1))",
+     "options": [
+      "False False True True",
+      "True False True True",
+      "False True True True",
+      "False False False True"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "The number 0 and the empty string are false. Any non-empty string is true, including \"False\". Any non-zero number is true."
+    },
+    {
+     "n": 7,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(5, 0, -2):\n    print(i, end=\" \")",
+     "options": [
+      "5 3 1",
+      "5 3 1 -1",
+      "4 2 0",
+      "5 4 3 2 1"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "The step of -2 counts down from 5. The values are 5, 3 and 1. The stop value 0 is never included."
+    },
+    {
+     "n": 8,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "i = 0\nwhile i < 5:\n    i += 2\nelse:\n    print(\"end\", i)",
+     "options": [
+      "end 6",
+      "end 5",
+      "6",
+      "end 4"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "i goes 2, 4, then 6. The loop ends without a `break`, so the `else` block runs. It shows the final i, 6."
+    },
+    {
+     "n": 9,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for n in [2, 4, 6]:\n    if n % 3 == 0:\n        break\nelse:\n    print(\"none\")\nprint(n)",
+     "options": [
+      "none 2",
+      "none",
+      "6",
+      "none 6"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "When n reaches 6, `6 % 3` is 0, so the `break` runs. The `else` of a loop is skipped after a `break`. The variable n keeps the value 6."
+    },
+    {
+     "n": 10,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "c = 0\nfor i in range(1, 4):\n    for j in range(i):\n        c += j\nprint(c)",
+     "options": [
+      "3",
+      "6",
+      "9",
+      "4"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The inner loop adds 0 for i = 1. It adds 0 and 1 for i = 2. It adds 0, 1 and 2 for i = 3. The total is 0 + 1 + 3, which is 4."
+    },
+    {
+     "n": 11,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "v = 12\nif v > 10 and v % 2:\n    print(\"A\")\nelif v > 10:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "A B"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "12 is greater than 10, but `12 % 2` is 0, so the first test is false. The `elif` test, `v > 10`, is true, so B prints."
+    },
+    {
+     "n": 12,
+     "block": 2,
+     "type": "multi",
+     "text": "Which of the following code snippets run forever? (Select two answers)",
+     "code": null,
+     "options": [
+      "n = 0\nwhile n < 3:\n    n += 1",
+      "n = 5\nwhile n > 0:\n    n += 1",
+      "while True:\n    pass",
+      "while True:\n    break"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1,
+      2
+     ],
+     "why": "`while True` with no `break` never ends. The second loop makes n larger, so `n > 0` stays true. The other two loops end."
+    },
+    {
+     "n": 13,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(6):\n    if i % 2 == 0:\n        continue\n    if i > 4:\n        break\n    print(i, end=\" \")",
+     "options": [
+      "1 3",
+      "2 4",
+      "1 3 5",
+      "1 3 4"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`continue` skips the even values. When i reaches 5, the test `i > 4` is true, so `break` ends the loop. Only 1 and 3 print."
+    },
+    {
+     "n": 14,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(2, 9, 3):\n    pass\nprint(i)",
+     "options": [
+      "9",
+      "5",
+      "8",
+      "11"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "range(2, 9, 3) gives 2, 5 and 8. The loop variable keeps its last value after the loop, which is 8."
+    },
+    {
+     "n": 15,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "n = 10\nsteps = 0\nwhile n != 1:\n    if n % 2 == 0:\n        n //= 2\n    else:\n        n = 3 * n + 1\n    steps += 1\nprint(steps)",
+     "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "n goes 10, 5, 16, 8, 4, 2, 1. That takes six steps, so steps ends at 6."
+    },
+    {
+     "n": 16,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(3):\n    for j in range(3):\n        if i + j == 2:\n            break\n        print(i, j, end=\" \")",
+     "options": [
+      "0 0 0 1",
+      "0 0 1 0 2 0",
+      "0 0 0 1 1 0 2 0",
+      "0 0 0 1 1 0"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "`break` stops only the inner loop. It runs as soon as i + j equals 2. So the pairs 0 0, 0 1 and 1 0 print."
+    },
+    {
+     "n": 17,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a, len(b))",
+     "options": [
+      "[1, 2, 3] 3",
+      "[1, 2, 3] 4",
+      "[1, 2, 3, 4] 3",
+      "[1, 2, 3, 4] 4"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "`b = a` does not copy the list. Both names point to the same list. So the append shows up in `a`, and `b` has four items."
+    },
+    {
+     "n": 18,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "t = (1, 2, 3)\nprint(t[1:], t[-1], len(t))",
+     "options": [
+      "(2, 3) 2 3",
+      "(1, 2) 3 3",
+      "(2, 3) 3 3",
+      "[2, 3] 3 3"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "A slice of a tuple is a tuple. `t[1:]` is (2, 3). Index -1 is the last item, 3. The tuple has three items."
+    },
+    {
+     "n": 19,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "d = {\"a\": 1, \"b\": 2}\nd[\"c\"] = 3\nd[\"a\"] = 10\nprint(len(d), d[\"a\"], list(d))",
+     "options": [
+      "3 10 [1, 2, 3]",
+      "3 10 ['a', 'b', 'c']",
+      "3 1 ['a', 'b', 'c']",
+      "2 10 ['a', 'b']"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "Assigning to a new key adds it, so d has three keys. Assigning to an existing key replaces the value. `list(d)` gives the keys in insertion order."
+    },
+    {
+     "n": 20,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "s = \"Python\"\nprint(s[1:4], s[::-1][0], s.upper()[:2])",
+     "options": [
+      "yth n PY",
+      "yt n PY",
+      "yth n py",
+      "yth P PY"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`s[1:4]` takes the characters at index 1, 2 and 3, which are yth. `s[::-1]` reverses the string, and its first character is n. `s.upper()[:2]` is PY."
+    },
+    {
+     "n": 21,
+     "block": 3,
+     "type": "multi",
+     "text": "Which of the following lines raise an error? (Select two answers)",
+     "code": "t = (1, 2)",
+     "options": [
+      "t + (3,)",
+      "t.append(3)",
+      "t * 2",
+      "t[0] = 5"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1,
+      3
+     ],
+     "why": "A tuple cannot be changed after it is created. Item assignment raises TypeError, and `append` does not exist for tuples. Joining or repeating a tuple makes a new one."
+    },
+    {
+     "n": 22,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "lst = [5, 3, 8, 1]\nlst.sort()\nlst.insert(1, 9)\nprint(lst)",
+     "options": [
+      "[1, 3, 9, 5, 8]",
+      "[1, 9, 3, 5]",
+      "[1, 9, 3, 5, 8]",
+      "[9, 1, 3, 5, 8]"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`sort()` orders the list as [1, 3, 5, 8]. Then `insert(1, 9)` puts 9 at index 1 and moves the rest along."
+    },
+    {
+     "n": 23,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "d = {\"x\": 1}\nprint(d.get(\"y\"), d.get(\"y\", 0), \"x\" in d)",
+     "options": [
+      "KeyError",
+      "None 0 False",
+      "None 0 True",
+      "0 0 True"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`get` returns None for a missing key unless you give a default. It never raises KeyError. The test `\"x\" in d` checks the keys, so it is True."
+    },
+    {
+     "n": 24,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "words = \"a-b-c\".split(\"-\")\nprint(len(words), \"+\".join(words))",
+     "options": [
+      "3 a+b+c",
+      "3 a-b-c",
+      "5 a+b+c",
+      "3 abc"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`split(\"-\")` gives three pieces. `\"+\".join(words)` joins them with plus signs."
+    },
+    {
+     "n": 25,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "x = [1, 2, 3]\ny = x[:]\ny[0] = 9\nprint(x, y)",
+     "options": [
+      "[1, 2, 3] [1, 2, 3]",
+      "[9, 2, 3] [9, 2, 3]",
+      "[9, 2, 3] [1, 2, 3]",
+      "[1, 2, 3] [9, 2, 3]"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The slice `x[:]` makes a real copy. Changing the copy does not change the original."
+    },
+    {
+     "n": 26,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def f(a, b=2, c=3):\n    return a + b + c\n\nprint(f(1), f(1, c=10))",
+     "options": [
+      "6 6",
+      "12 13",
+      "6 13",
+      "6 14"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`f(1)` uses both defaults, so the sum is 1 + 2 + 3, which is 6. `f(1, c=10)` keeps b as 2, so the sum is 1 + 2 + 10, which is 13."
+    },
+    {
+     "n": 27,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def g(x):\n    x = x + 1\n    return x * 2\n\nn = 4\nprint(g(n), n)",
+     "options": [
+      "10 4",
+      "8 4",
+      "10 5",
+      "8 5"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "The function changes its own copy of x, not the variable n. It returns (4 + 1) * 2, which is 10. The outer n stays 4."
+    },
+    {
+     "n": 28,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def h():\n    print(\"h\")\n\nv = h()\nprint(v)",
+     "options": [
+      "None",
+      "h None",
+      "h h",
+      "h"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "Calling `h()` prints h. The function has no `return`, so `v` is None. The second print shows None."
+    },
+    {
+     "n": 29,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "x = 5\n\ndef f():\n    x = 10\n    return x\n\nprint(f(), x)",
+     "options": [
+      "5 10",
+      "10 5",
+      "10 10",
+      "5 5"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "The `x` inside the function is a new local variable. It does not change the outer x, which stays 5."
+    },
+    {
+     "n": 30,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "try:\n    n = int(\"7\")\nexcept ValueError:\n    print(\"E\", end=\" \")\nelse:\n    print(\"O\", end=\" \")\nfinally:\n    print(\"F\")",
+     "options": [
+      "O",
+      "E O F",
+      "O F",
+      "E F"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`int(\"7\")` works, so there is no exception. The `else` block runs and prints O. The `finally` block always runs and prints F."
+    },
+    {
+     "n": 31,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "d = {}\ntry:\n    print(d[\"k\"])\nexcept IndexError:\n    print(\"I\")\nexcept KeyError:\n    print(\"K\")",
+     "options": [
+      "I K",
+      "The program crashes",
+      "I",
+      "K"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "A missing dictionary key raises KeyError. The `IndexError` branch does not match, so the `KeyError` branch runs."
+    },
+    {
+     "n": 32,
+     "block": 4,
+     "type": "multi",
+     "text": "Which of the following calls are valid? (Select two answers)",
+     "code": "def f(x, y, z=0):\n    return x + y + z",
+     "options": [
+      "f(1, 2, 3, 4)",
+      "f(y=1, x=2)",
+      "f(1)",
+      "f(1, 2)"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1,
+      3
+     ],
+     "why": "`x` and `y` are required, and z is optional. Keyword arguments can come in any order. `f(1)` is missing y, and `f(1, 2, 3, 4)` has too many arguments."
+    },
+    {
+     "n": 33,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def r(n):\n    if n == 0:\n        return 0\n    return n + r(n - 1)\n\nprint(r(4))",
+     "options": [
+      "6",
+      "4",
+      "10",
+      "24"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "The function adds n to the result for n - 1. For 4 that is 4 + 3 + 2 + 1 + 0, which is 10."
+    },
+    {
+     "n": 34,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def chk(v):\n    if v < 0:\n        raise ValueError(\"neg\")\n    return v\n\ntry:\n    chk(-1)\nexcept ValueError as e:\n    print(\"caught\", e)",
+     "options": [
+      "caught neg",
+      "caught",
+      "neg",
+      "ValueError: neg"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`raise` creates a ValueError with the message neg. The `except` block catches it and prints the message with `e`."
+    },
+    {
+     "n": 35,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def add(items):\n    items.append(0)\n    items = [9]\n    return items\n\ndata = [1]\nr = add(data)\nprint(data, r)",
+     "options": [
+      "[1, 0] [9]",
+      "[1] [9]",
+      "[9] [9]",
+      "[1, 0] [1, 0]"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`append` changes the list that the caller passed in. The line `items = [9]` then points the local name at a new list. The function returns that new list."
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Exam F",
+   "blockCounts": {
+    "1": 6,
+    "2": 10,
+    "3": 9,
+    "4": 10
+   },
+   "questions": [
+    {
+     "n": 1,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "print(\"a\" + \"b\" * 2, \"-\" * 3, sep=\"|\")",
+     "options": [
+      "abab|---",
+      "abb|-3",
+      "ab2|---",
+      "abb|---"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "Repetition comes before joining, so \"b\" * 2 is bb and the first item is abb. The second item is three hyphens. The separator is a vertical bar."
+    },
+    {
+     "n": 2,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output if the user enters `12`?",
+     "code": "n = input()\nprint(n + \"!\", int(n) / 4)",
+     "options": [
+      "12! 3.0",
+      "3.0 12!",
+      "12! 3.00",
+      "12! 3"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`input()` gives the text 12, and adding \"!\" joins them. `int(n) / 4` is true division, so it gives the float 3.0."
+    },
+    {
+     "n": 3,
+     "block": 1,
+     "type": "multi",
+     "text": "Which of the following variable names are illegal? (Select two answers)",
+     "code": null,
+     "options": [
+      "_x1",
+      "Total",
+      "for",
+      "my-name"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2,
+      3
+     ],
+     "why": "A hyphen is not allowed in a name, and `for` is a reserved word. `_x1` and `Total` are legal."
+    },
+    {
+     "n": 4,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "print(17 // 5, 17 % 5, -17 // 5, 17 / 5)",
+     "options": [
+      "3 3 -4 3.4",
+      "3 2 -4 3.4",
+      "3 2 -3 3.4",
+      "3 2 -4 3"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "`//` rounds down, so 17 // 5 is 3 and -17 // 5 is -4. The remainder is 2. `/` keeps the fraction, giving 3.4."
+    },
+    {
+     "n": 5,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "print(not (3 > 2 and 1 > 2), 3 > 2 or 1 / 0 > 0, 2 == 2.0)",
+     "options": [
+      "True ZeroDivisionError True",
+      "True True False",
+      "False True True",
+      "True True True"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "`1 > 2` is false, so the `and` is false and `not` makes it True. The `or` stops at the true left side, so the division never runs. Also 2 == 2.0 is True."
+    },
+    {
+     "n": 6,
+     "block": 1,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "x = \"5\"\ny = int(x) * 2\nz = x * 2\nprint(y, z, type(y) == type(z))",
+     "options": [
+      "10 55 True",
+      "10 55 False",
+      "10 10 True",
+      "55 55 False"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "`int(x) * 2` is the number 10. `x * 2` repeats the text, giving 55. An integer and a string have different types, so the comparison is False."
+    },
+    {
+     "n": 7,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(1, 10, 4):\n    print(i, end=\" \")",
+     "options": [
+      "1 5 9",
+      "1 4 7",
+      "1 5",
+      "1 5 9 13"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "range(1, 10, 4) gives 1, 5 and 9. The next value, 13, is past the stop of 10."
+    },
+    {
+     "n": 8,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "n = 3\nwhile n:\n    print(n, end=\" \")\n    n -= 1",
+     "options": [
+      "2 1 0",
+      "3 2 1 0",
+      "3 2",
+      "3 2 1"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The value 0 is false, so the loop stops before printing it. n prints as 3, 2 and 1."
+    },
+    {
+     "n": 9,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(3):\n    print(i, end=\" \")\nelse:\n    print(\"end\")",
+     "options": [
+      "0 1 end",
+      "end",
+      "0 1 2",
+      "0 1 2 end"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "There is no `break`, so the loop ends normally. Then the `else` block runs and prints end."
+    },
+    {
+     "n": 10,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "c = 0\nfor i in range(4):\n    for j in range(4):\n        if i < j:\n            c += 1\nprint(c)",
+     "options": [
+      "4",
+      "16",
+      "6",
+      "10"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "The count rises only when i is less than j. The pairs are (0,1), (0,2), (0,3), (1,2), (1,3) and (2,3). That is 6."
+    },
+    {
+     "n": 11,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "x = 0\nif x:\n    print(\"T\")\nif not x:\n    print(\"N\")\nelse:\n    print(\"Y\")",
+     "options": [
+      "Y",
+      "T N",
+      "T Y",
+      "N"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The first `if` is false because 0 is false. The second `if not x` is true, so N prints. Its `else` branch is skipped."
+    },
+    {
+     "n": 12,
+     "block": 2,
+     "type": "multi",
+     "text": "Which of the following statements are true? (Select two answers)",
+     "code": null,
+     "options": [
+      "A loop `else` runs after a `break`.",
+      "`pass` ends the loop.",
+      "`continue` skips the rest of the current pass.",
+      "`break` ends the innermost loop at once."
+     ],
+     "optionStyle": "text",
+     "answer": [
+      2,
+      3
+     ],
+     "why": "`pass` does nothing at all. A loop `else` is skipped when a `break` runs."
+    },
+    {
+     "n": 13,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "total = 0\nfor i in range(1, 8):\n    if i % 3 == 0:\n        continue\n    total += i\nprint(total)",
+     "options": [
+      "16",
+      "19",
+      "28",
+      "9"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "`continue` skips 3 and 6. The loop adds 1, 2, 4, 5 and 7, which makes 19."
+    },
+    {
+     "n": 14,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "i = 0\nwhile True:\n    i += 1\n    if i % 4 == 0:\n        break\nprint(i)",
+     "options": [
+      "5",
+      "0",
+      "4",
+      "3"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "i goes 1, 2, 3 and then 4. At 4, the test `i % 4 == 0` is true, so the loop breaks. Then 4 prints."
+    },
+    {
+     "n": 15,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for i in range(3):\n    for j in range(3):\n        if j > i:\n            continue\n        print(j, end=\"\")",
+     "options": [
+      "000111222",
+      "0 1 2",
+      "012012012",
+      "001012"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "`continue` skips any j that is larger than i. i = 0 prints 0. i = 1 prints 01. i = 2 prints 012. Joined together, that is 001012."
+    },
+    {
+     "n": 16,
+     "block": 2,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "n = 5\nr = 1\nwhile n > 1:\n    r *= n\n    n -= 1\nprint(r, n)",
+     "options": [
+      "24 1",
+      "120 0",
+      "120 5",
+      "120 1"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The loop multiplies r by 5, 4, 3 and 2. That gives 120. The loop stops when n is 1."
+    },
+    {
+     "n": 17,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "a = [3, 1, 2]\nb = sorted(a)\nprint(a, b)",
+     "options": [
+      "[3, 1, 2] [1, 2, 3]",
+      "[1, 2, 3] [1, 2, 3]",
+      "[1, 2, 3] [3, 1, 2]",
+      "[3, 1, 2] [3, 1, 2]"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`sorted()` returns a new sorted list and leaves the original alone."
+    },
+    {
+     "n": 18,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "lst = [1, 2, 3, 4, 5]\nprint(lst[1:4], lst[::2], lst[-2:])",
+     "options": [
+      "[2, 3, 4] [1, 3, 5] [5]",
+      "[2, 3, 4] [1, 3, 5] [4, 5]",
+      "[2, 3, 4, 5] [1, 3, 5] [4, 5]",
+      "[1, 2, 3] [1, 3, 5] [4, 5]"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "`lst[1:4]` takes indexes 1 to 3. `lst[::2]` takes every second item. `lst[-2:]` takes the last two."
+    },
+    {
+     "n": 19,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "d = {\"a\": 1}\nd.update({\"b\": 2, \"a\": 5})\nprint(d)",
+     "options": [
+      "{'a': 5, 'b': 2}",
+      "{'b': 2, 'a': 5}",
+      "{'a': 1, 'b': 2}",
+      "{'a': 5}"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "`update` adds new keys and replaces the value of existing keys. Key a becomes 5, and key b is added at the end."
+    },
+    {
+     "n": 20,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "t = (5,)\nu = (5)\nprint(type(t), type(u))",
+     "options": [
+      "<class 'tuple'> <class 'int'>",
+      "<class 'int'> <class 'tuple'>",
+      "<class 'tuple'> <class 'tuple'>",
+      "<class 'int'> <class 'int'>"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "A one-item tuple needs a trailing comma, as in `(5,)`. Without the comma, `(5)` is just the number 5 in brackets."
+    },
+    {
+     "n": 21,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "s = \"  Hello, World  \"\nprint(s.strip().lower().replace(\"l\", \"L\"))",
+     "options": [
+      "hello, world",
+      "HeLLo, WorLd",
+      "heLLo, worLd",
+      "heLLo,worLd"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`strip()` removes the outer spaces. `lower()` makes every letter small. Then `replace` turns each l into L."
+    },
+    {
+     "n": 22,
+     "block": 3,
+     "type": "multi",
+     "text": "Which of the following expressions are True? (Select two answers)",
+     "code": "x = [1, 2, 3]\ny = x\nz = x[:]",
+     "options": [
+      "z == x",
+      "z is x",
+      "y is z",
+      "y is x"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0,
+      3
+     ],
+     "why": "`y = x` gives a second name for the same list, so `y is x` is True. `x[:]` is a separate list with equal contents, so `z == x` is True but `z is x` is False."
+    },
+    {
+     "n": 23,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "d = {\"a\": 1, \"b\": 2, \"c\": 3}\ntotal = 0\nfor k in d:\n    total += d[k]\nprint(total, \"b\" in d, 2 in d)",
+     "options": [
+      "6 True True",
+      "6 False False",
+      "6 True False",
+      "3 True False"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "Looping over a dictionary gives its keys, so the loop adds the values 1, 2 and 3. The `in` test checks keys only. \"b\" is a key, but 2 is a value."
+    },
+    {
+     "n": 24,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "words = [\"b\", \"a\", \"c\"]\nwords.append(\"d\")\nwords.reverse()\nr = words.pop(0)\nprint(words, r)",
+     "options": [
+      "['c', 'a', 'b'] d",
+      "['a', 'b', 'd'] d",
+      "['d', 'c', 'a', 'b'] d",
+      "['c', 'a', 'b'] c"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "After the append and reverse, the list is ['d', 'c', 'a', 'b']. `pop(0)` removes and returns the first item, d."
+    },
+    {
+     "n": 25,
+     "block": 3,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "s = \"banana\"\nprint(s.count(\"an\"), s.find(\"n\"), s.index(\"a\"))",
+     "options": [
+      "2 2 1",
+      "3 2 1",
+      "2 3 1",
+      "2 2 0"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "The text \"an\" appears twice in banana. `find(\"n\")` gives the first n at index 2. The first a is at index 1."
+    },
+    {
+     "n": 26,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def area(w, h=2):\n    return w * h\n\nprint(area(3), area(h=5, w=2), area(4, 4))",
+     "options": [
+      "6 10 8",
+      "6 10 16",
+      "12 10 16",
+      "6 7 16"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "The default h is 2, so `area(3)` is 6. Keyword arguments can come in any order, so `area(h=5, w=2)` is 10. `area(4, 4)` is 16."
+    },
+    {
+     "n": 27,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def f(n):\n    n += 1\n    return n\n\na = 1\na = f(a)\na = f(a)\nprint(a)",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      0
+     ],
+     "why": "Each call returns the number plus 1, and the result is stored back in a. So a goes from 1 to 2 and then 3."
+    },
+    {
+     "n": 28,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def show(x):\n    if x > 0:\n        return \"pos\"\n\nprint(show(-1))",
+     "options": [
+      "0",
+      "pos",
+      "False",
+      "None"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The `if` test is false for -1, so the function reaches its end with no `return`. Such a function returns None."
+    },
+    {
+     "n": 29,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "total = 0\n\ndef add(n):\n    global total\n    total += n\n\nadd(2)\nadd(5)\nprint(total)",
+     "options": [
+      "UnboundLocalError",
+      "7",
+      "5",
+      "0"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "`global total` lets the function change the outer variable. The two calls add 2 and 5."
+    },
+    {
+     "n": 30,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def f():\n    try:\n        return \"try\"\n    finally:\n        print(\"fin\")\n\nprint(f())",
+     "options": [
+      "fin",
+      "try fin",
+      "try",
+      "fin try"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "The `finally` block runs before the function hands back its value. So fin prints first, and then the print shows try."
+    },
+    {
+     "n": 31,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "for v in [\"4\", \"x\", \"\"]:\n    try:\n        print(int(v), end=\" \")\n    except ValueError:\n        print(\"V\", end=\" \")",
+     "options": [
+      "4 V",
+      "4 V V",
+      "V V V",
+      "4 x V"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "`int(\"4\")` works. `int(\"x\")` and `int(\"\")` both raise ValueError, so each prints V."
+    },
+    {
+     "n": 32,
+     "block": 4,
+     "type": "multi",
+     "text": "Which of the following lines raise ZeroDivisionError? (Select two answers)",
+     "code": null,
+     "options": [
+      "print(7 % 3)",
+      "print(1 / 0)",
+      "print(7 % 0)",
+      "print(0 / 7)"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1,
+      2
+     ],
+     "why": "Dividing by zero raises the error, and so does taking a remainder with zero. Dividing zero by 7 is fine."
+    },
+    {
+     "n": 33,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def pw(b, e):\n    if e == 0:\n        return 1\n    return b * pw(b, e - 1)\n\nprint(pw(2, 5))",
+     "options": [
+      "10",
+      "32",
+      "25",
+      "64"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      1
+     ],
+     "why": "The function multiplies b by itself e times. So `pw(2, 5)` is 2 * 2 * 2 * 2 * 2, which is 32."
+    },
+    {
+     "n": 34,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def div(a, b):\n    try:\n        r = a // b\n    except ZeroDivisionError:\n        return \"zero\"\n    else:\n        return r\n\nprint(div(7, 2), div(1, 0))",
+     "options": [
+      "3 ZeroDivisionError",
+      "zero zero",
+      "3 zero",
+      "3.5 zero"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      2
+     ],
+     "why": "`7 // 2` is 3, so the `else` block returns it. `1 // 0` raises ZeroDivisionError, and the `except` block returns zero."
+    },
+    {
+     "n": 35,
+     "block": 4,
+     "type": "single",
+     "text": "What is the output of the following code?",
+     "code": "def sw(a, b):\n    return b, a\n\nx, y = sw(1, 2)\nprint(x, y, sw(3, 4))",
+     "options": [
+      "1 2 (3, 4)",
+      "2 1 4 3",
+      "2 1 [4, 3]",
+      "2 1 (4, 3)"
+     ],
+     "optionStyle": "code",
+     "answer": [
+      3
+     ],
+     "why": "A function can return several values as a tuple. `x, y = sw(1, 2)` unpacks it, so x is 2 and y is 1. Printing `sw(3, 4)` shows the tuple."
+    }
+   ]
   }
  ]
 };
